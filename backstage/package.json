@@ -99,7 +99,8 @@
     "@grpc/grpc-js": ">=1.14.5",
     "webpack-dev-middleware": ">=7.4.6",
     "react-dev-utils@npm:^12.0.0-next.60": "patch:react-dev-utils@npm%3A12.0.1#~/.yarn/patches/react-dev-utils-npm-12.0.1-83ba06e3ee.patch",
-    "http-cache-semantics": ">=4.3.0 <5"
+    "http-cache-semantics": ">=4.3.0 <5",
+    "@module-federation/bridge-react-webpack-plugin/semver": "^7.8.6"
   },
   "prettier": "@backstage/cli/config/prettier",
   "lint-staged": {
